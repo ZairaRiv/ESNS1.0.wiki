@@ -1,1 +1,4 @@
-Welcome to the ESNS1.0 wiki!
+Information with regards to ESNS.life
+Guide:
+Requirements, Definitions
+  Includes functional requirements with scenarios 
