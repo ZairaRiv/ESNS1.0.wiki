@@ -1,4 +1,7 @@
-Information with regards to ESNS.life
-Guide:
-Requirements, Definitions
-  Includes functional requirements with scenarios 
+Table of Contents
+...........Requirements...............
+Contains a list of functional and non 
+functional requirements 
+..........Explanation................
+Contains an explanation of how the
+website works 
