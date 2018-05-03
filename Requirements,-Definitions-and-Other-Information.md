@@ -90,12 +90,15 @@ Main Map
 The main map is shown on the first website, ESNS.life. This map is what allows other students to view where the shooter is. Red dots will be shown on the building(s) where reports are being made, where each dot represents a report done by a student. The more dots the more likely the shooter is in that building or surrounding areas.
 
 Anonymity
+
 Students will be anonymous
 
 Defining Users
+
 Students are considered those who are actively attending the school. This does not count in past students or students who are accepted, but not yet enrolled. Administrators are also allowed to see this information, and have more access than students do. Administrators count as any counting faculty member working at Fresno State.
 
 Reports
 Reports can be made by various ways. One way is for the student to directly report by clicking report button that will automatically send the information to be processed without being obvious to the perpetrator. This will send a report out to admin to look over and to notify the police. Once police are notified, other students and administrators will also be notified and the location of danger will also be shown to the student. Reports can also be made by the administrators, where the administrators follow a procedure similar to that of the student. Again, once police are notified students and administrators alike will be notified via text message and e-mail that there is a shooter present along with a link to the website.
-Likewise, it should be noted that all the report options have an emergency and non-emergency format that is reached via a questionnaire asked to the user. This helps determine if you are in a situation where you should be calling 9-1-1 instead of using the website. For a non-emergency mode it helps with the collection of data, in a manner that is easier to store and give to the police.
+Likewise, it should be noted that all the report options have an emergency and non-emergency format that is reached via a questionnaire asked to the user. This helps determine if you are in a situation where you should be calling 9-1-1 instead of using the website. For a non-emergency mode it helps with the collection of data, in a manner that is easier to store and give to the police. To determine an ACTIVE scenario if you are in danger or being hurt immediately you are to call 9-1-1 immediately. The purpose of the website is NOT to replace 9-1-1 but rather to help law enforcement and students in case of emergency situations. Even with the added report options the main feature of the website continues to be the shooting report option, as it can help locate a shooter during an emergency mode. 
+
 For additional reporting options, some data gathering will be made for the benefit of the victim. That is to say, it will try to inflict the least damage on an already traumatic event. For example, rape will be coded in a way that soothes the user and tries to minimize PTSD.
