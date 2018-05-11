@@ -30,4 +30,4 @@ With the load balancer and web servers handling the bulk of the load regarding "
 
 # On-Site Hosting
 
-Thanks to segmented design, it would be entirely possible to host parts of the website on campus.  For example, going to https://www.esns.life could be configured to serve JSON locally to IP addresses hosted on campus.  The load balancers and web servers could be hosted on site, with only the MySQL database being offsite.  There are many configuration options possible to help solve network resource problems.
+Thanks to the segmented design, it would be entirely possible to host parts of the website on campus.  For example, going to https://www.esns.life could be configured to serve JSON locally to IP addresses hosted on campus.  The load balancers and web servers could be hosted on site, with only the MySQL database being offsite.  There are many configuration options possible to help solve network resource problems.
