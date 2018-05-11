@@ -5,7 +5,7 @@ There are two main areas of concern.  CPU usage on the MySQL database and bandwi
 # Client Browsers
 ## Rendering the UI and Maps
 
-The website was constructed as a single page app, and all visual changes being the result of JSON requests to the load balancer below. Also, it constructs an SVG map from scratch via JavaScript, relieving the servers of the burden. This design also helps the concern of network bandwidth, due to only needing to pass polygonal coordinates to the SVG constructor via JSON, drawing the campus only takes 2.2KB of data, and updates regarding the shooter's location takes less than 500B (yes, bytes) per pull.  It would also be possible to change the rate of client pull rate dynamically via the updates.  
+The website was constructed as a single page app, and all visual changes being the result of JSON requests to the load balancer below. The biggest bandwidth concern is the shooter location map.  In testing, we could not get JPEGs or GIFs to fall below 200K when representing the CSUF campus.  We solved the problem by offloading the creation of the map to the client.  The client constructs an SVG map from scratch via JavaScript, relieving the servers of the burden. This design also helps the concern of network bandwidth, due to only needing to pass polygonal coordinates to the SVG constructor via JSON, drawing the campus only takes 2.2KB of data, and updates regarding the shooter's location takes less than 500B (yes, bytes) per pull.  It would also be possible to change the rate of client pull rate dynamically via the updates.  
 
 Thanks to our low-bandwidth design and further help from NGINX module "gzip", the shooter report/map page only requires 4.9KB for all assets.
 
