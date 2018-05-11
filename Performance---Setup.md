@@ -21,7 +21,7 @@ The load balancer also provides redundancy in case of web server failure, as fai
 # NGINX Web Server(s)
 ## Compiling MySQL Results into JSON
 
-Behind the load balancer can sit any number of web servers, as many as required, to process MySQL results into JSON.  This is done via simple PHP files.  The PHP files can also handle security access to the JSON, as well as potential MySQL injection attacks.  Due to the caching benefits of being behind the load balancer, CPU usage is likely to be low, even in extreme circumstances.
+Behind the load balancer can sit any number of web servers, as many as required, that serve as our API layer.  This is done via simple PHP files.  The PHP files can also handle security access to the JSON, as well as potential MySQL injection attacks.  Due to the caching benefits of being behind the load balancer, CPU usage is likely to be low, even in extreme circumstances.
 
 # MySQL
 ## Keeping Track of Locations
