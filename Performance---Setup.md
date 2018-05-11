@@ -9,7 +9,7 @@ The website was constructed as a single page app, and all visual changes being t
 
 We solved the problem by offloading the creation of the map to the client.  The client constructs an SVG map from scratch via JavaScript, relieving the web servers of the processing burden and drastically lowering network bandwidth needs.  Due to only needing to pass polygonal coordinates to the SVG constructor via JSON, drawing the campus now only takes 2.2KB of data, and updates regarding the shooter's location takes less than 500B (yes, bytes) per pull.  If bandwidth continued to be a concern, it is possible to change the rate of client pull rate dynamically via the shooter updates.  
 
-Thanks to our low-bandwidth design and further help from NGINX module "gzip", the shooter report/map page only requires 4.9KB for all assets.
+Thanks to our low-bandwidth design and further help from NGINX module "gzip", the shooter report/map page only requires 4.9KB for _all_ assets.
 
 # NGINX Proxy
 ## Load Balancer + Caching Server
